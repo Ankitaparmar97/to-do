@@ -5,7 +5,6 @@ See the [README.md](schema/README.md) for database before running this todo app.
 
 ## Run the to-do app
 ```bash
-cd to-do
 mvn spring-boot:run
 ```
 
